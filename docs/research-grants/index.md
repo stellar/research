@@ -8,7 +8,17 @@ slug: /research-grants
 
 The Stellar Development Foundation is soliciting proposals for scientific, technological, economic, and legal research advancing the foundation’s goals of financial inclusion, fast and inexpensive cross-border payments, efficient decentralized markets, and other beneficial applications of blockchain technology.
 
-Awards will be provided to academic institutions as unrestricted gifts intended to support an individual with PI status. The funds are intended to support the cost of one graduate student or one post-doc for 12 months, plus reasonable expenses such as conference travel. To qualify, your institution must be a degree-granting institution whose primary mission is research or higher education, and your institution must be able to confirm that you are authorized to lead research (PI status). Students, consultants, for-profit businesses, and other institutions that do not grant degrees are not eligible. Awards are paid to academic institutions only and never to individuals. If you do not qualify, please take a look at the [Stellar Community Fund](https://communityfund.stellar.org/) instead.
+Awards are one-time, unrestricted gifts made to academic institutions to support the research of an individual with PI status.
+
+## Eligibility
+
+To qualify, your institution must be one of the following:
+- A degree-granting institution whose primary mission is research or higher education
+- A non-profit research institution whose primary mission is academic research (as opposed to applied or contract research) and whose researchers supervise PhD students enrolled at a partner university
+
+Your institution must also be able to confirm that you are authorized to lead research (PI status). PIs at any career stage are welcome. Co-PIs must likewise be authorized by their institution to lead research; other participants can be listed as key personnel.
+
+Students, consultants, for-profit businesses, and other institutions that do not meet the criteria above are not eligible. Students and post-docs without PI status can participate in a proposal led by an eligible PI. Awards are paid to institutions only and never to individuals. If you do not qualify, please take a look at the [Stellar Community Fund](https://communityfund.stellar.org/) instead.
 
 ## Topics
 
@@ -26,7 +36,16 @@ Topics of interest include but are not limited to:
 - Governance of distributed systems
 - Smart contracts languages
 
-Proposals should propose to make novel scientific contributions, and activities such a literature reviews are not in scope (we expect PIs to be experts in the fields of the proposal).
+Proposals should propose to make novel scientific contributions, and activities such as literature reviews are not in scope (we expect PIs to be experts in the fields of the proposal).
+
+## Budget
+
+Budgets are flexible. A typical award supports one graduate student or one post-doc for 12 months, plus reasonable expenses such as conference travel, but this is not required. Salaries (including PI salary), tuition, travel, equipment, data, and computing are all acceptable. What matters is that the budget is itemized, clearly explained, and proportionate to the proposed work.
+
+- **Amount:** The budget may not exceed $150,000 in total for the whole project, including overhead. A rough historical average of funded proposals is $75,000.
+- **Overhead:** Awards are unrestricted gifts, not sponsored research contracts: they come with no deliverables, formal reporting, or financial audits. Many universities therefore charge a reduced overhead (indirect cost) rate on gifts; please check whether this applies to yours. High overhead does not disqualify a proposal, but it will be taken into account in our evaluation.
+- **Dates:** There is no required start date or spending deadline. Please state the planned duration of the project in the proposal.
+- **Reporting:** We appreciate updates on the research, but no formal reports are required.
 
 ## Applying for a grant
 
@@ -39,9 +58,9 @@ Your proposal should be in PDF format, no longer than 3 pages, and in at least 1
 - Title
 - Abstract
 - One paragraph biography of principal investigator, including their current academic appointment and highlighting relevant research results and/or former students
-- Statement that the PI is authorized by their institution to submit research proposals and to lead research (i.e. they have PI status)
+- Statement that the PI is authorized by their institution to submit research proposals and to lead research (i.e. they have PI status). One sentence is enough; no signature is needed at this stage, and we will ask your institution to confirm it if the proposal is selected.
 - Technical proposal body
-- Budget not to exceed $150,000 (a rough historical average of funded proposals is $75,000)
+- Itemized budget (see [Budget](#budget) above)
 - When known, please name the student or post-doc interested in participating in the research.
 - Statement of intent not to patent the results, including a brief description of the principal investigator’s track record in patenting or not patenting research
 - Bibliography
