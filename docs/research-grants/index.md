@@ -40,7 +40,7 @@ Proposals should propose to make novel scientific contributions, and activities 
 
 ## Budget
 
-Budgets are flexible. A typical award supports one graduate student or one post-doc for 12 months, plus reasonable expenses such as conference travel, but this is not required. Salaries (including PI salary), tuition, travel, equipment, data, and computing are all acceptable. What matters is that the budget is itemized, clearly explained, and proportionate to the proposed work.
+Budgets are flexible. A typical award supports one graduate student or one post-doc for 12 months, plus reasonable expenses such as conference travel, but this is not required. Student and post-doc salaries, tuition, travel, equipment, data, and computing are all acceptable. Modest PI salary is also acceptable, but should not be the main expense. What matters is that the budget is itemized, clearly explained, and proportionate to the proposed work.
 
 - **Amount:** The budget may not exceed $150,000 in total for the whole project, including overhead. A rough historical average of funded proposals is $75,000.
 - **Overhead:** Awards are unrestricted gifts, not sponsored research contracts: they come with no deliverables, formal reporting, or financial audits. Many universities therefore charge a reduced overhead (indirect cost) rate on gifts; please check whether this applies to yours. High overhead does not disqualify a proposal, but it will be taken into account in our evaluation.
