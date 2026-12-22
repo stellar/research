@@ -15,6 +15,7 @@ Awards will be provided to academic institutions as unrestricted gifts intended 
 Topics of interest include but are not limited to:
 - Privacy-preserving technology, including improvements to both efficiency and regulatory compliance of private payments
 - Formal verification, including verification of smart contracts and distributed systems
+- Cryptography and security
 - Byzantine fault tolerant, Sybil-resistant, open peer-to-peer networks
 - Research related to the Federated Byzantine Agreement model
 - Market mechanisms for decentralized finance
