@@ -53,6 +53,10 @@ We review grant proposals quarterly.
 The submission deadlines are March 31, June 30, September 30, and December 31.
 There is a limit of maximum 2 submissions per calendar year.
 
+Proposals are reviewed by a committee that may include members of the academic community or other external reviewers.
+As such, submitted proposals are not confidential.
+Funding decisions are usually made within 2 months of the submission deadline.
+
 Your proposal should be in PDF format, no longer than 3 pages, and in at least 11-point type, with the following outline:
 
 - Title
